@@ -1,0 +1,43 @@
+# Model weights (large files, downloaded at runtime)
+*.pth
+weights/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Output images (user-generated)
+output_*/
+upscaled_*/
+input.jpg
+output_*.png
+*.zip
+
+# Logs
+*.log
+
+# Gemini/agent artifacts
+.gemini/
+.agent/
